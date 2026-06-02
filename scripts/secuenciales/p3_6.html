@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3.6 Descuento por Precio</title>
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<div class="pagina">
+  <div class="barra-nav">
+    <span class="nombre-nav" id="nombre-nav">Usuario</span>
+    <a href="../../index.html" class="btn-inicio">🏠</a>
+  </div>
+  <div class="caja-problema">
+    <h2>3.6 — Descuento por Precio</h2>
+    <p class="descripcion">Mayor o igual a $200 → 15% descuento. Mayor a $100 y menor a $200 → 12%. Menor a $100 → 10%.</p>
+    <img src="../../images/descuento.png" class="imagen-referencia">
+    <label>Precio del artículo ($):</label>
+    <input type="number" id="precio" placeholder="Ej: 250">
+    <button class="btn-calcular" onclick="calcular_3_6()">Calcular</button>
+    <div class="resultado" id="resultado">
+      <h3>// Resultado</h3>
+      <p>Precio original: <strong id="r-precio"></strong></p>
+      <p>Descuento aplicado: <strong id="r-desc-pct"></strong> (<strong id="r-desc-monto"></strong>)</p>
+      <p class="total">Precio final: $<span id="r-total"></span></p>
+    </div>
+  </div>
+</div>
+<script src="../scripts/problemas.js"></script>
+<script> cargarNombre(); </script>
+</body>
+</html>

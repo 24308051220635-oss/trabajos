@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3.9 Seguro de Auto</title>
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<div class="pagina">
+  <div class="barra-nav">
+    <span class="nombre-nav" id="nombre-nav">Usuario</span>
+    <a href="../../index.html" class="btn-inicio">🏠</a>
+  </div>
+  <div class="caja-problema">
+    <h2>3.9 — Seguro de Auto</h2>
+    <p class="descripcion">Plan A: $1,200 base. Plan B: $950 base. Se agregan cargos por alcohol, lentes, enfermedad y edad.</p>
+    <img src="../../images/seguro.png" class="imagen-referencia">
+    <label>Plan de cobertura:</label>
+    <select id="plan" style="width:100%;padding:10px;background:#111122;border:1px solid #2a2a45;color:#ede9fe;font-size:0.95rem;">
+      <option value="A">Plan A — Cobertura Amplia ($1,200)</option>
+      <option value="B">Plan B — Daños a Terceros ($950)</option>
+    </select>
+    <label>Edad del conductor:</label>
+    <input type="number" id="edad" placeholder="Ej: 35">
+    <label style="margin-top:14px;">
+      <input type="checkbox" id="alcohol" style="width:auto;margin-right:8px;">
+      ¿Bebe alcohol habitualmente? (+10%)
+    </label>
+    <label>
+      <input type="checkbox" id="lentes" style="width:auto;margin-right:8px;">
+      ¿Usa lentes? (+5%)
+    </label>
+    <label>
+      <input type="checkbox" id="enfermedad" style="width:auto;margin-right:8px;">
+      ¿Padece enfermedad? (+5%)
+    </label>
+    <button class="btn-calcular" onclick="calcular_3_9()">Calcular</button>
+    <div class="resultado" id="resultado">
+      <h3>// Resultado</h3>
+      <p>Plan: <strong id="r-plan"></strong></p>
+      <p>Costo base: <strong id="r-base"></strong></p>
+      <p>Cargos adicionales: <strong id="r-cargo"></strong></p>
+      <p class="total">Total póliza: $<span id="r-total"></span></p>
+    </div>
+  </div>
+</div>
+<script src="../scripts/problemas.js"></script>
+<script> cargarNombre(); </script>
+</body>
+</html>

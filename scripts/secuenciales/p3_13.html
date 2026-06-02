@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3.13 Pasaje Escolar</title>
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<div class="pagina">
+  <div class="barra-nav">
+    <span class="nombre-nav" id="nombre-nav">Usuario</span>
+    <a href="../../index.html" class="btn-inicio">🏠</a>
+  </div>
+  <div class="caja-problema">
+    <h2>3.13 — Pasaje Escolar</h2>
+    <p class="descripcion">Más de 100 alumnos → $20 c/u. Entre 50-100 → $35. Entre 20-49 → $40. Menos de 20 → $70.</p>
+    <img src="../../images/autobus.png" class="imagen-referencia">
+    <label>Número de alumnos:</label>
+    <input type="number" id="alumnos" placeholder="Ej: 75">
+    <button class="btn-calcular" onclick="calcular_3_13()">Calcular</button>
+    <div class="resultado" id="resultado">
+      <h3>// Resultado</h3>
+      <p>Alumnos: <strong id="r-alumnos"></strong></p>
+      <p>Costo por alumno: <strong id="r-costo-alumno"></strong></p>
+      <p class="total">Total grupo: $<span id="r-total"></span></p>
+    </div>
+  </div>
+</div>
+<script src="../scripts/problemas.js"></script>
+<script> cargarNombre(); </script>
+</body>
+</html>

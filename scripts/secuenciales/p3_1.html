@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3.1 ¿Puede votar?</title>
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<div class="pagina">
+  <div class="barra-nav">
+    <span class="nombre-nav" id="nombre-nav">Usuario</span>
+    <a href="../../index.html" class="btn-inicio">🏠</a>
+  </div>
+  <div class="caja-problema">
+    <h2>3.1 — ¿Puede votar?</h2>
+    <p class="descripcion">Determina si una persona puede votar en las próximas elecciones con base en su edad. Se requiere ser mayor de 18 años.</p>
+    <img src="../../images/votar.png" class="imagen-referencia">
+    <label>Edad de la persona:</label>
+    <input type="number" id="edad" placeholder="Ej: 20">
+    <button class="btn-calcular" onclick="calcular_3_1()">Calcular</button>
+    <div class="resultado" id="resultado">
+      <h3>// Resultado</h3>
+      <p>Edad: <strong id="r-edad"></strong> años</p>
+      <p class="total"><span id="r-resultado"></span></p>
+    </div>
+  </div>
+</div>
+<script src="../scripts/problemas.js"></script>
+<script> cargarNombre(); </script>
+</body>
+</html>
